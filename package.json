@@ -1,0 +1,34 @@
+{
+  "name": "examples",
+  "version": "1.0.0",
+  "description": "Advanced MegaFlow SDK use cases",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "01-check": "tsx --env-file=.env src/01-check-balance.ts",
+    "02-batch": "tsx --env-file=.env src/02-batch-eth-transfer.ts",
+    "03-wrap": "tsx --env-file=.env src/03-wrap-eth-batch.ts",
+    "04-yield": "tsx --env-file=.env src/04-yield-optimizer.ts",
+    "05-loop": "tsx --env-file=.env src/05-leverage-loop.ts",
+    "06-nft": "tsx --env-file=.env src/06-nft-sweep-and-stake.ts",
+    "07-snipe": "tsx --env-file=.env src/07-token-snipe-and-protect.ts",
+    "08-intent": "tsx --env-file=.env src/08-bridge-intent.ts",
+    "09-arbitrage": "tsx --env-file=.env src/09-flash-arbitrage.ts",
+    "10-repay": "tsx --env-file=.env src/10-debt-repayment.ts",
+    "11-airdrop": "tsx --env-file=.env src/11-airdrop-claim-and-sell.ts",
+    "12-payroll": "tsx --env-file=.env src/12-payroll-batch.ts",
+    "13-rebalance": "tsx --env-file=.env src/13-portfolio-rebalance.ts",
+    "14-options": "tsx --env-file=.env src/14-options-payoff.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@megaflow/sdk": "file:../sdk",
+    "dotenv": "^17.3.1",
+    "tsx": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.13"
+  }
+}
